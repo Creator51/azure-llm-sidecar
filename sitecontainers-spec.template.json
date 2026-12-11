@@ -1,0 +1,22 @@
+[
+  {
+    "name": "chat-api",
+    "properties": {
+      "image": "acrsidecargautam01.azurecr.io/chat-api:v1",
+      "targetPort": "8080",
+      "isMain": true,
+      "authType": "UserAssigned",
+      "userManagedIdentityClientId": "02065222-343d-47d2-95ba-070a527ea82a"
+    }
+  },
+  {
+    "name": "model-server",
+    "properties": {
+      "image": "acrsidecargautam01.azurecr.io/model-server:v1",
+      "targetPort": "11434",
+      "isMain": false,
+      "authType": "UserAssigned",
+      "userManagedIdentityClientId": "02065222-343d-47d2-95ba-070a527ea82a"
+    }
+  }
+]
